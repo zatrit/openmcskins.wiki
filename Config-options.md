@@ -51,7 +51,7 @@ Render player Optifine/Cloaks+/Mantle cosmetics if ``true``
 
 ### ears
 
-Render player ears if ``true`` (requires [Manningham Mills](https://github.com/Chocohead/Fabric-ASM/releases/tag/v2.0))
+Render player ears if ``true`` (requires [Manningham Mills](https://jitpack.io/com/github/Chocohead/Fabric-ASM/v2.3/Fabric-ASM-v2.3.jar))
 
 ## Config example
 
