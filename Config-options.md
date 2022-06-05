@@ -53,7 +53,7 @@ Render player Optifine/Cloaks+/Mantle cosmetics if ``true``
 
 Render player ears if ``true`` (requires [Manningham Mills](https://github.com/Chocohead/Fabric-ASM/releases/tag/v2.0))
 
-### Config example
+## Config example
 
 ```yaml
 ignoreAnimatedCapes: false
