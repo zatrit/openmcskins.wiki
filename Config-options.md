@@ -4,7 +4,7 @@
 
 This option accepts a list of sources from which the mod tries to load skins.
 
-###### Types of sources:
+###### Types of sources
 
 * !mojang - official Mojang API
 * !server [IP] - any server that implements the ely.by API
@@ -53,7 +53,7 @@ Render player Optifine/Cloaks+/Mantle cosmetics if ``true``
 
 Render player ears if ``true`` (requires [Manningham Mills](https://github.com/Chocohead/Fabric-ASM/releases/tag/v2.0))
 
-### Config example:
+### Config example
 
 ```yaml
 ignoreAnimatedCapes: false
