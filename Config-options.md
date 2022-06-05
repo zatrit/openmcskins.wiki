@@ -1,4 +1,4 @@
-## Here are all the config options:
+## List of config options
 
 ### hosts
 
