@@ -6,7 +6,8 @@ This option accepts a list of sources from which the mod tries to load skins.
 
 ###### Types of sources
 
-* !mojang - official Mojang API
+* !mojang [REFILL_ALWAYS | REFILL_EMPTY | DONT_REFILL] - official Mojang API (REFILL_ALWAYS allows to ignore skins 
+sent by plugins like SkinsRestorer)
 * !server [IP] - any server that implements the ely.by API
 * !local [Directory] - directory where the mod will look for skins
 * !elyby - ely.by API
