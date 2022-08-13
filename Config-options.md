@@ -20,6 +20,7 @@ sent by plugins like SkinsRestorer)
   and ``{id}`` by player UUID
 * !tlauncher - TLauncher API
 * !mantle - Mantle API
+* !cloaksplus - Cloaks+ API
 
 ### resolvingTimeout
 
@@ -72,6 +73,7 @@ hosts:
   - !cosmetica 'NO_THIRD_PARTY'
   - !local 'C:\MySkins'
   - !minecraftcapes
+  - !cloaksplus
   - !tlauncher
   - !optifine
   - !labymod
