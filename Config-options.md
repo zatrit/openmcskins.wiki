@@ -21,6 +21,7 @@ sent by plugins like SkinsRestorer)
 * !tlauncher - TLauncher API
 * !mantle - Mantle API
 * !cloaksplus - Cloaks+ API
+* !wynntils - Wynntils capes API (no custom ears)
 
 ### resolvingTimeout
 
@@ -75,6 +76,7 @@ hosts:
   - !minecraftcapes
   - !cloaksplus
   - !tlauncher
+  - !wynntils
   - !optifine
   - !labymod
   - !fivezig
